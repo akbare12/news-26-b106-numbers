@@ -1,8 +1,8 @@
 # news-26-b106-numbers
 
-[![news-26-b106-numbers](badge.svg)](https://make.fun/bounty/news-image-20261126)
-[![rank](rank.svg)](https://make.fun/bounty/news-image-20261126)
-[![reward](reward.svg)](https://make.fun/bounty/news-image-20261126)
+[![news-26-b106-numbers](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/akbare12/news-26-b106-numbers/rank.svg)](https://make.fun/bounty/news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/akbare12/news-26-b106-numbers/reward.svg)](https://make.fun/bounty/news-image-20261126)
 
 One image that sums up the world's news of **Thursday 26 November 2026**
 — 50 stories across 10 regions, in layout V102: masthead, timeline strip,
